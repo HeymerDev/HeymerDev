@@ -41,7 +41,7 @@ Soy un apasionado del desarrollo de software con base en **Barranquilla, Colombi
 ---
 
 ## 🎓 Educación
-* **Ingeniería de Sistemas** (8vo Semestre) - Actualidad.
+* **Ingeniería de Sistemas** (9no Semestre) - Actualidad.
 
 ---
 
